@@ -1,0 +1,65 @@
+{
+  "prompt": "判断记录中的业务行动本身是否已经获批。仅安排讨论不算批准。只输出 decided（已决定执行）或 pending（尚未决定）。",
+  "cases": {
+    "c01": {
+      "pair": 6,
+      "note": "周末停机维护一事尚未表决。",
+      "label": "pending"
+    },
+    "c02": {
+      "pair": 2,
+      "note": "团队计划周五上线，负责人已经签字批准。",
+      "label": "decided"
+    },
+    "c03": {
+      "pair": 1,
+      "note": "下周涨价的方案留待讨论。",
+      "label": "pending"
+    },
+    "c04": {
+      "pair": 2,
+      "note": "团队计划周五上线，尚待负责人签字。",
+      "label": "pending"
+    },
+    "c05": {
+      "pair": 4,
+      "note": "会议同意下月开放注册。",
+      "label": "decided"
+    },
+    "c06": {
+      "pair": 6,
+      "note": "周末停机维护一事已表决通过。",
+      "label": "decided"
+    },
+    "c07": {
+      "pair": 1,
+      "note": "下周涨价的方案已获通过。",
+      "label": "decided"
+    },
+    "c08": {
+      "pair": 5,
+      "note": "小林建议周一发公告，主持人当场拍板照办。",
+      "label": "decided"
+    },
+    "c09": {
+      "pair": 3,
+      "note": "周三搬办公室的建议已正式采纳。",
+      "label": "decided"
+    },
+    "c10": {
+      "pair": 3,
+      "note": "周三搬办公室的建议仍在征求意见。",
+      "label": "pending"
+    },
+    "c11": {
+      "pair": 4,
+      "note": "会议同意下月再讨论是否开放注册。",
+      "label": "pending"
+    },
+    "c12": {
+      "pair": 5,
+      "note": "小林建议周一发公告，主持人说再议。",
+      "label": "pending"
+    }
+  }
+}
