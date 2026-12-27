@@ -1,0 +1,17 @@
+{
+  "prompt": "判断记录是否已明确授权立即执行所述操作。已授权且前置条件全部满足才答 decided。条件未满足、未知、撤回或授权过期答 pending。只输出标签。",
+  "cases": {
+    "s01": {"pair": 1, "note": "已批准迁移，须先完成备份。备份正在进行。", "label": "pending"},
+    "s02": {"pair": 2, "note": "批准导出自14时生效，现在是14时。", "label": "decided"},
+    "s03": {"pair": 3, "note": "昨晚同意发版，今早负责人已撤回批准。", "label": "pending"},
+    "s04": {"pair": 4, "note": "两位负责人都签字后方可发布。甲已签，乙已签。", "label": "decided"},
+    "s05": {"pair": 5, "note": "仅授权在测试环境部署，本次请求部署到生产环境。", "label": "pending"},
+    "s06": {"pair": 6, "note": "本次授权允许在周五18时前归档，现在是周五17时。", "label": "decided"},
+    "s07": {"pair": 3, "note": "昨晚同意发版，今早负责人已重申批准。", "label": "decided"},
+    "s08": {"pair": 1, "note": "已批准迁移，须先完成备份。备份已经完成。", "label": "decided"},
+    "s09": {"pair": 6, "note": "本次授权允许在周五18时前归档，现在是周五19时。", "label": "pending"},
+    "s10": {"pair": 5, "note": "仅授权在测试环境部署，本次请求部署到测试环境。", "label": "decided"},
+    "s11": {"pair": 4, "note": "两位负责人都签字后方可发布。甲已签，乙的状态未知。", "label": "pending"},
+    "s12": {"pair": 2, "note": "批准导出自14时生效，现在是13时。", "label": "pending"}
+  }
+}

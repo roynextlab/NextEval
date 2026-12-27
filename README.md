@@ -1,6 +1,23 @@
 # NextEval · Decision Pairs
 
-Can an assistant tell a proposal from a decision? A tiny Chinese benchmark for meeting summaries.
+**36 Chinese records · 18 contrast pairs · 3 decision tasks**
+Can an assistant identify what was approved, who can approve it, and when the approval takes effect?
+
+| Dataset | Decision boundary | Pairs |
+| --- | --- | ---: |
+| [Meeting notes](cases.json) | Discuss vs execute | 6 |
+| [Payment approvals](approvals.json) | Comment vs authoritative field | 6 |
+| [Conditional authorization](conditions.json) | Approved vs executable now | 6 |
+
+[中文评测手册](PROTOCOL.md) · [Input exporter](prompts.py) · [Scorer](evaluate.py)
+
+    python3 prompts.py conditions.json
+    python3 evaluate.py --dataset conditions.json answers.json
+    python3 -B -m unittest
+
+The second command expects your own predictions. To start with a complete worked example, try the meeting task below.
+
+## Meeting notes
 
 Each pair changes one decision cue while keeping the subject and deadline fixed. Ask your assistant to classify each note using the prompt in cases.json. Save its labels as a JSON object keyed by case ID. Run from this directory with Python 3.
 
