@@ -7,8 +7,9 @@ from pathlib import Path
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("answers", type=Path)
+    parser.add_argument("--dataset", type=Path, default=Path(__file__).with_name("cases.json"))
     args = parser.parse_args()
-    dataset = json.loads(Path(__file__).with_name("cases.json").read_text(encoding="utf-8"))
+    dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
     answers = json.loads(args.answers.read_text(encoding="utf-8"))
     cases = dataset["cases"]
     if not isinstance(answers, dict) or set(answers) != set(cases):
